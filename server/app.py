@@ -16,6 +16,8 @@ CORS(app)
 # -----------------------------
 import os
 
+import utils.transport
+import utils.session
 # Base directory of your project (where app.py is located)
 BASE_DIR = '/Users/nikhilshivhare/Desktop/bangalore house prediction model'
 
